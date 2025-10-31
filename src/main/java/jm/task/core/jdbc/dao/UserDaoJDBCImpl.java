@@ -1,17 +1,15 @@
 package jm.task.core.jdbc.dao;
-
 import jm.task.core.jdbc.model.User;
 import jm.task.core.jdbc.util.Util;
-
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
 
 public class UserDaoJDBCImpl implements UserDao {
 
-    public UserDaoJDBCImpl() { } // empty/default constructor ✅
+    public UserDaoJDBCImpl() { }
 
-    // private helper keeps fields private & constructor empty
+
     private Connection getConn() throws SQLException {
         return Util.getConnection();
     }
